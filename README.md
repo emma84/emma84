@@ -1,6 +1,8 @@
 ![Emmanuel Olmedo - Java Backend Developer](banner.png)
 # Emmanuel Olmedo
+<br>
 ### 🛠️ Tecnologías y Herramientas que más uso
+<br>
 <div align="center">
   <!-- Java -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
