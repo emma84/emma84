@@ -1,16 +1,36 @@
-## Hi there 👋
+# Emmanuel Olmedo
 
-<!--
-**emma84/emma84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Java Backend Developer** | Spring Boot | Microservices | REST APIs | SQL
 
-Here are some ideas to get you started:
+> Java Backend Developer with 6+ years of experience building enterprise applications for telecom, government, and energy environments. I build and maintain backend microservices, REST APIs, and database integrations with Java and Spring Boot, with hands-on CI/CD, testing, and production support. I use Claude (AI) daily to support development, analysis, debugging, and documentation. Based in Argentina, open to remote opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+
+- **Backend:** Java 8/11/17/21, Spring Boot, Spring Cloud, Hibernate, JPA
+- **APIs & Architecture:** REST APIs, Microservices, Clean Code, SOLID
+- **Databases:** Oracle, MySQL, SQL
+- **Testing & Quality:** JUnit 5, Mockito, SonarQube
+- **DevOps & Tools:** Git, GitHub, GitLab, Jenkins, CI/CD, Kibana, Jira
+- **AI Tools:** Claude (daily use)
+- **Ways of working:** Scrum, Agile
+
+## Featured Projects
+
+- **[semilla-backend](https://github.com/emma84/semilla-backend)** - Backend for an online sales store built with Java 21 and Spring Boot.  
+  *Java 21, Spring Boot*
+- **[ApiRest-Kiosco](https://github.com/emma84/ApiRest-Kiosco)** - REST API for store management (stock, sales, and suppliers).  
+  *Java, Spring Boot, Hibernate, JPA, Oracle*
+- **[comparador-pedidos](https://github.com/emma84/comparador-pedidos)** - Desktop Java 21 app to compare placed orders against supplier deliveries.  
+  *Java 21*
+
+## What I Work On
+
+- Backend microservices for business-critical flows (promotions, notifications, integrations, collections).
+- REST APIs and database-backed services with Java/Spring Boot.
+- Production bug fixing, incident support, and continuous delivery in Agile teams.
+
+## Connect
+
+- LinkedIn: [linkedin.com/in/emmanuel-olmedo](https://www.linkedin.com/in/emmanuel-olmedo)
+- GitHub: [github.com/emma84](https://github.com/emma84)
+- Email: [eolmedo@gmail.com](mailto:eolmedo@gmail.com)
