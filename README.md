@@ -1,4 +1,4 @@
-![Emmanuel Olmedo - Java Backend Developer](banner.png)
+![Emmanuel Olmedo - Java Backend Developer](assets/banner.png)
 # Emmanuel Olmedo
 ### 🛠️ Tecnologías y Herramientas que más uso
 <div align="center">
