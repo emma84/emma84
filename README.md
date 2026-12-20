@@ -1,4 +1,3 @@
-![Emmanuel Olmedo - Java Backend Developer](assets/banner.png)
 # Emmanuel Olmedo
 
 **Java Backend Developer** | Spring Boot | Microservices | REST APIs | SQL
