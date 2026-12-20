@@ -1,12 +1,6 @@
 ![Emmanuel Olmedo - Java Backend Developer](banner.png)
 # Emmanuel Olmedo
 <br>
-<div align="center">
-  <img height="150em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=arielmirra&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/> 
-  <img height="150em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=arielmirra&layout=compact&langs_count=7&theme=dracula&include_all_commits=true&count_private=true"/>
-</div>
-<br>
-<br>
 ### 🛠️ Tecnologías y Herramientas que más uso
 <br>
 <div align="center">
