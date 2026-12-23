@@ -1,18 +1,6 @@
-![Emmanuel Olmedo - Java Backend Developer](banner.png)
+﻿![Emmanuel Olmedo - Java Backend Developer](banner.png)
+
 # Emmanuel Olmedo
-<br>
-### 🛠️ Tecnologías y Herramientas que más uso
-<br>
-<div align="center">
-  <!-- Java -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-  <!-- Spring -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" width="40" height="40"/>
-  <!-- GitHub -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
-  <!-- JavaScript -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-</div>
 
 **Java Backend Developer** | Spring Boot | Microservices | REST APIs | SQL
 
@@ -45,6 +33,7 @@
 
 ## Connect
 
+- Portfolio: [emma84.github.io](https://emma84.github.io/)
 - LinkedIn: [linkedin.com/in/emmanuel-olmedo](https://www.linkedin.com/in/emmanuel-olmedo)
 - GitHub: [github.com/emma84](https://github.com/emma84)
 - Email: [eolmedo@gmail.com](mailto:eolmedo@gmail.com)
